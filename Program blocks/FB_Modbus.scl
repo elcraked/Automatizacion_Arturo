@@ -1,0 +1,82 @@
+﻿FUNCTION_BLOCK "FB_Modbus"
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_INPUT 
+      b_req : Bool;
+      b_disconnect : Bool;
+   END_VAR
+
+   VAR_OUTPUT 
+      b_done : Array[0..3] of Bool;
+      b_busy : Array[0..3] of Bool;
+      b_error : Array[0..3] of Bool;
+      w_status : Array[0..3] of Word;
+   END_VAR
+
+   VAR_IN_OUT 
+      data_ptr_digital_inputs : Array[0..7] of Bool;
+      data_ptr_input_registers : Array[0..5] of Word;
+      data_ptr_holding_registers : Array[0..1] of Word;
+      data_ptr_coils : Array[0..7] of Bool;
+   END_VAR
+
+   VAR 
+      connect {InstructionName := 'TCON_IP_v4'; LibVersion := '1.0'; ExternalAccessible := 'False'; ExternalVisible := 'False'; ExternalWritable := 'False'; S7_SetPoint := 'False'} : Array[0..3] of TCON_IP_v4 := [(64, 1, 11, true, ([192, 168, 0, 100]), 502, ()), (64, 2, 11, true, ([192, 168, 0, 100]), 502, ()), (64, 3, 11, true, ([192, 168, 0, 100]), 502, ()), (64, 16#4, 11, true, ([192, 168, 0, 100]), 502, ())];
+   END_VAR
+
+
+BEGIN
+	"MB_CLIENT_DB"(REQ := #b_req,
+	                 DISCONNECT := #b_disconnect,
+	                 MB_MODE := 102,
+	                 MB_DATA_ADDR := 10001,
+	                 MB_DATA_LEN := 8,
+	                 DONE => #b_done[0],
+	                 BUSY => #b_busy[0],
+	                 ERROR => #b_error[0],
+	                 STATUS => #w_status[0],
+	                 MB_DATA_PTR := #data_ptr_digital_inputs,
+	                 CONNECT := #connect[0]
+	);
+	
+	"MB_CLIENT_DB_1"(REQ:=#b_req,
+	                 DISCONNECT:=#b_disconnect,
+	                 MB_MODE:=104,
+	                 MB_DATA_ADDR:= 30001,
+	                 MB_DATA_LEN:=6,
+	                 DONE=>#b_done[1],
+	                 BUSY=>#b_busy[1],
+	                 ERROR=>#b_error[1],
+	                 STATUS=>#w_status[1],
+	                 MB_DATA_PTR:=#data_ptr_input_registers,
+	                 CONNECT:=#connect[1]
+	);
+	
+	"MB_CLIENT_DB_2"(REQ := #b_req,
+	                 DISCONNECT := #b_disconnect,
+	                 MB_MODE := 115,
+	                 MB_DATA_ADDR := 0,
+	                 MB_DATA_LEN := 8,
+	                 DONE => #b_done[2],
+	                 BUSY => #b_busy[2],
+	                 ERROR => #b_error[2],
+	                 STATUS => #w_status[2],
+	                 MB_DATA_PTR := #data_ptr_coils,
+	                 CONNECT := #connect[2]
+	);
+	
+	"MB_CLIENT_DB_3"(REQ := #b_req,
+	                 DISCONNECT := #b_disconnect,
+	                 MB_MODE := 116,
+	                 MB_DATA_ADDR := 40001,
+	                 MB_DATA_LEN := 2,
+	                 DONE => #b_done[3],
+	                 BUSY => #b_busy[3],
+	                 ERROR => #b_error[3],
+	                 STATUS => #w_status[3],
+	                 MB_DATA_PTR := #data_ptr_holding_registers,
+	                 CONNECT := #connect[3]
+	);
+	
+END_FUNCTION_BLOCK
+

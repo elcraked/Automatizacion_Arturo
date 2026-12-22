@@ -1,0 +1,2359 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V20" />
+  <SW.Blocks.OB ID="0">
+    <AttributeList>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
+  <Section Name="Input">
+    <Member Name="Initial_Call" Datatype="Bool" Informative="true">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Initial call of this OB</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Remanence" Datatype="Bool" Informative="true">
+      <Comment>
+        <MultiLanguageText Lang="en-US">=True, if remanent data are available</MultiLanguageText>
+      </Comment>
+    </Member>
+  </Section>
+  <Section Name="Temp">
+    <Member Name="macro_etapa1" Datatype="Bool" />
+    <Member Name="macro_etapa2" Datatype="Bool" />
+    <Member Name="macro_etapa3" Datatype="Bool" />
+    <Member Name="macro_etapa4" Datatype="Bool" />
+    <Member Name="macro_etapa5" Datatype="Bool" />
+  </Section>
+  <Section Name="Constant" />
+</Sections></Interface>
+      <MemoryLayout>Optimized</MemoryLayout>
+      <Name>Main</Name>
+      <Namespace />
+      <Number>1</Number>
+      <ProgrammingLanguage>LAD</ProgrammingLanguage>
+      <SecondaryType>ProgramCycle</SecondaryType>
+      <SetENOAutomatically>false</SetENOAutomatically>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <SW.Blocks.CompileUnit ID="3" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><StructuredText xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/StructuredText/v4">
+  <Access Scope="GlobalVariable" UId="21">
+    <Symbol UId="22">
+      <Component Name="Data_Amatamotion" UId="23">
+        <BooleanAttribute Name="HasQuotes" UId="24">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="25" />
+      <Component Name="Analog_input_1" UId="26" />
+    </Symbol>
+  </Access>
+  <Blank UId="27" />
+  <Token Text=":=" UId="28" />
+  <Blank UId="29" />
+  <Access Scope="Call" UId="30">
+    <Instruction Name="INT_TO_REAL" UId="31">
+      <Token Text="(" UId="32" />
+      <NamelessParameter UId="33">
+        <Access Scope="Call" UId="34">
+          <Instruction Name="WORD_TO_INT" UId="35">
+            <Token Text="(" UId="36" />
+            <NamelessParameter UId="37">
+              <Access Scope="GlobalVariable" UId="38">
+                <Symbol UId="39">
+                  <Component Name="Data_Modbus" UId="40">
+                    <BooleanAttribute Name="HasQuotes" UId="41">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="42" />
+                  <Component Name="Buffer_input_registers" UId="43">
+                    <Token Text="[" UId="44" />
+                    <Access Scope="LiteralConstant" UId="45">
+                      <Constant UId="46">
+                        <ConstantValue UId="48">0</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="49" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="51" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="53" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="54" />
+  <NewLine UId="55" />
+  <Access Scope="GlobalVariable" UId="56">
+    <Symbol UId="57">
+      <Component Name="Data_Amatamotion" UId="58">
+        <BooleanAttribute Name="HasQuotes" UId="59">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="60" />
+      <Component Name="Analog_input_2" UId="61" />
+    </Symbol>
+  </Access>
+  <Blank UId="62" />
+  <Token Text=":=" UId="63" />
+  <Blank UId="64" />
+  <Access Scope="Call" UId="65">
+    <Instruction Name="INT_TO_REAL" UId="66">
+      <Token Text="(" UId="67" />
+      <NamelessParameter UId="68">
+        <Access Scope="Call" UId="69">
+          <Instruction Name="WORD_TO_INT" UId="70">
+            <Token Text="(" UId="71" />
+            <NamelessParameter UId="72">
+              <Access Scope="GlobalVariable" UId="73">
+                <Symbol UId="74">
+                  <Component Name="Data_Modbus" UId="75">
+                    <BooleanAttribute Name="HasQuotes" UId="76">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="77" />
+                  <Component Name="Buffer_input_registers" UId="78">
+                    <Token Text="[" UId="79" />
+                    <Access Scope="LiteralConstant" UId="80">
+                      <Constant UId="81">
+                        <ConstantValue UId="83">1</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="84" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="86" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="88" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="89" />
+  <NewLine UId="90" />
+  <Access Scope="GlobalVariable" UId="91">
+    <Symbol UId="92">
+      <Component Name="Data_Amatamotion" UId="93">
+        <BooleanAttribute Name="HasQuotes" UId="94">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="95" />
+      <Component Name="Analog_input_3" UId="96" />
+    </Symbol>
+  </Access>
+  <Blank UId="97" />
+  <Token Text=":=" UId="98" />
+  <Blank UId="99" />
+  <Access Scope="Call" UId="100">
+    <Instruction Name="INT_TO_REAL" UId="101">
+      <Token Text="(" UId="102" />
+      <NamelessParameter UId="103">
+        <Access Scope="Call" UId="104">
+          <Instruction Name="WORD_TO_INT" UId="105">
+            <Token Text="(" UId="106" />
+            <NamelessParameter UId="107">
+              <Access Scope="GlobalVariable" UId="108">
+                <Symbol UId="109">
+                  <Component Name="Data_Modbus" UId="110">
+                    <BooleanAttribute Name="HasQuotes" UId="111">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="112" />
+                  <Component Name="Buffer_input_registers" UId="113">
+                    <Token Text="[" UId="114" />
+                    <Access Scope="LiteralConstant" UId="115">
+                      <Constant UId="116">
+                        <ConstantValue UId="118">2</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="119" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="121" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="123" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="124" />
+  <NewLine UId="125" />
+  <Access Scope="GlobalVariable" UId="126">
+    <Symbol UId="127">
+      <Component Name="Data_Amatamotion" UId="128">
+        <BooleanAttribute Name="HasQuotes" UId="129">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="130" />
+      <Component Name="Analog_input_4" UId="131" />
+    </Symbol>
+  </Access>
+  <Blank UId="132" />
+  <Token Text=":=" UId="133" />
+  <Blank UId="134" />
+  <Access Scope="Call" UId="135">
+    <Instruction Name="INT_TO_REAL" UId="136">
+      <Token Text="(" UId="137" />
+      <NamelessParameter UId="138">
+        <Access Scope="Call" UId="139">
+          <Instruction Name="WORD_TO_INT" UId="140">
+            <Token Text="(" UId="141" />
+            <NamelessParameter UId="142">
+              <Access Scope="GlobalVariable" UId="143">
+                <Symbol UId="144">
+                  <Component Name="Data_Modbus" UId="145">
+                    <BooleanAttribute Name="HasQuotes" UId="146">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="147" />
+                  <Component Name="Buffer_input_registers" UId="148">
+                    <Token Text="[" UId="149" />
+                    <Access Scope="LiteralConstant" UId="150">
+                      <Constant UId="151">
+                        <ConstantValue UId="153">3</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="154" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="156" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="158" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="159" />
+  <NewLine UId="160" />
+  <Access Scope="GlobalVariable" UId="161">
+    <Symbol UId="162">
+      <Component Name="Data_Amatamotion" UId="163">
+        <BooleanAttribute Name="HasQuotes" UId="164">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="165" />
+      <Component Name="Analog_input_5" UId="166" />
+    </Symbol>
+  </Access>
+  <Blank UId="167" />
+  <Token Text=":=" UId="168" />
+  <Blank UId="169" />
+  <Access Scope="Call" UId="170">
+    <Instruction Name="INT_TO_REAL" UId="171">
+      <Token Text="(" UId="172" />
+      <NamelessParameter UId="173">
+        <Access Scope="Call" UId="174">
+          <Instruction Name="WORD_TO_INT" UId="175">
+            <Token Text="(" UId="176" />
+            <NamelessParameter UId="177">
+              <Access Scope="GlobalVariable" UId="178">
+                <Symbol UId="179">
+                  <Component Name="Data_Modbus" UId="180">
+                    <BooleanAttribute Name="HasQuotes" UId="181">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="182" />
+                  <Component Name="Buffer_input_registers" UId="183">
+                    <Token Text="[" UId="184" />
+                    <Access Scope="LiteralConstant" UId="185">
+                      <Constant UId="186">
+                        <ConstantValue UId="188">4</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="189" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="191" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="193" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="194" />
+  <NewLine UId="195" />
+  <Access Scope="GlobalVariable" UId="196">
+    <Symbol UId="197">
+      <Component Name="Data_Amatamotion" UId="198">
+        <BooleanAttribute Name="HasQuotes" UId="199">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="200" />
+      <Component Name="Analog_input_6" UId="201" />
+    </Symbol>
+  </Access>
+  <Blank UId="202" />
+  <Token Text=":=" UId="203" />
+  <Blank UId="204" />
+  <Access Scope="Call" UId="205">
+    <Instruction Name="INT_TO_REAL" UId="206">
+      <Token Text="(" UId="207" />
+      <NamelessParameter UId="208">
+        <Access Scope="Call" UId="209">
+          <Instruction Name="WORD_TO_INT" UId="210">
+            <Token Text="(" UId="211" />
+            <NamelessParameter UId="212">
+              <Access Scope="GlobalVariable" UId="213">
+                <Symbol UId="214">
+                  <Component Name="Data_Modbus" UId="215">
+                    <BooleanAttribute Name="HasQuotes" UId="216">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="217" />
+                  <Component Name="Buffer_input_registers" UId="218">
+                    <Token Text="[" UId="219" />
+                    <Access Scope="LiteralConstant" UId="220">
+                      <Constant UId="221">
+                        <ConstantValue UId="223">5</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="224" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="226" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="228" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="229" />
+  <NewLine UId="230" />
+  <Access Scope="GlobalVariable" UId="231">
+    <Symbol UId="232">
+      <Component Name="Data_Amatamotion" UId="233">
+        <BooleanAttribute Name="HasQuotes" UId="234">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="235" />
+      <Component Name="Discrete_input_1" UId="236" />
+    </Symbol>
+  </Access>
+  <Blank UId="237" />
+  <Token Text=":=" UId="238" />
+  <Blank UId="239" />
+  <Access Scope="GlobalVariable" UId="240">
+    <Symbol UId="241">
+      <Component Name="Data_Modbus" UId="242">
+        <BooleanAttribute Name="HasQuotes" UId="243">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="244" />
+      <Component Name="Buffer_digital_Inputs" UId="245">
+        <Token Text="[" UId="246" />
+        <Access Scope="LiteralConstant" UId="247">
+          <Constant UId="248">
+            <ConstantValue UId="250">0</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="251" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="252" />
+  <NewLine UId="253" />
+  <Access Scope="GlobalVariable" UId="254">
+    <Symbol UId="255">
+      <Component Name="Data_Amatamotion" UId="256">
+        <BooleanAttribute Name="HasQuotes" UId="257">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="258" />
+      <Component Name="Discrete_input_2" UId="259" />
+    </Symbol>
+  </Access>
+  <Blank UId="260" />
+  <Token Text=":=" UId="261" />
+  <Blank UId="262" />
+  <Access Scope="GlobalVariable" UId="263">
+    <Symbol UId="264">
+      <Component Name="Data_Modbus" UId="265">
+        <BooleanAttribute Name="HasQuotes" UId="266">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="267" />
+      <Component Name="Buffer_digital_Inputs" UId="268">
+        <Token Text="[" UId="269" />
+        <Access Scope="LiteralConstant" UId="270">
+          <Constant UId="271">
+            <ConstantValue UId="273">1</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="274" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="275" />
+  <NewLine UId="276" />
+  <Access Scope="GlobalVariable" UId="277">
+    <Symbol UId="278">
+      <Component Name="Data_Amatamotion" UId="279">
+        <BooleanAttribute Name="HasQuotes" UId="280">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="281" />
+      <Component Name="Discrete_input_3" UId="282" />
+    </Symbol>
+  </Access>
+  <Blank UId="283" />
+  <Token Text=":=" UId="284" />
+  <Blank UId="285" />
+  <Access Scope="GlobalVariable" UId="286">
+    <Symbol UId="287">
+      <Component Name="Data_Modbus" UId="288">
+        <BooleanAttribute Name="HasQuotes" UId="289">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="290" />
+      <Component Name="Buffer_digital_Inputs" UId="291">
+        <Token Text="[" UId="292" />
+        <Access Scope="LiteralConstant" UId="293">
+          <Constant UId="294">
+            <ConstantValue UId="296">2</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="297" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="298" />
+  <NewLine UId="299" />
+  <Access Scope="GlobalVariable" UId="300">
+    <Symbol UId="301">
+      <Component Name="Data_Amatamotion" UId="302">
+        <BooleanAttribute Name="HasQuotes" UId="303">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="304" />
+      <Component Name="Discrete_input_4" UId="305" />
+    </Symbol>
+  </Access>
+  <Blank UId="306" />
+  <Token Text=":=" UId="307" />
+  <Blank UId="308" />
+  <Access Scope="GlobalVariable" UId="309">
+    <Symbol UId="310">
+      <Component Name="Data_Modbus" UId="311">
+        <BooleanAttribute Name="HasQuotes" UId="312">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="313" />
+      <Component Name="Buffer_digital_Inputs" UId="314">
+        <Token Text="[" UId="315" />
+        <Access Scope="LiteralConstant" UId="316">
+          <Constant UId="317">
+            <ConstantValue UId="319">3</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="320" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="321" />
+  <NewLine UId="322" />
+  <Access Scope="GlobalVariable" UId="323">
+    <Symbol UId="324">
+      <Component Name="Data_Amatamotion" UId="325">
+        <BooleanAttribute Name="HasQuotes" UId="326">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="327" />
+      <Component Name="Discrete_input_5" UId="328" />
+    </Symbol>
+  </Access>
+  <Blank UId="329" />
+  <Token Text=":=" UId="330" />
+  <Blank UId="331" />
+  <Access Scope="GlobalVariable" UId="332">
+    <Symbol UId="333">
+      <Component Name="Data_Modbus" UId="334">
+        <BooleanAttribute Name="HasQuotes" UId="335">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="336" />
+      <Component Name="Buffer_digital_Inputs" UId="337">
+        <Token Text="[" UId="338" />
+        <Access Scope="LiteralConstant" UId="339">
+          <Constant UId="340">
+            <ConstantValue UId="342">4</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="343" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="344" />
+  <NewLine UId="345" />
+  <Access Scope="GlobalVariable" UId="346">
+    <Symbol UId="347">
+      <Component Name="Data_Amatamotion" UId="348">
+        <BooleanAttribute Name="HasQuotes" UId="349">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="350" />
+      <Component Name="Discrete_input_6" UId="351" />
+    </Symbol>
+  </Access>
+  <Blank UId="352" />
+  <Token Text=":=" UId="353" />
+  <Blank UId="354" />
+  <Access Scope="GlobalVariable" UId="355">
+    <Symbol UId="356">
+      <Component Name="Data_Modbus" UId="357">
+        <BooleanAttribute Name="HasQuotes" UId="358">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="359" />
+      <Component Name="Buffer_digital_Inputs" UId="360">
+        <Token Text="[" UId="361" />
+        <Access Scope="LiteralConstant" UId="362">
+          <Constant UId="363">
+            <ConstantValue UId="365">5</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="366" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="367" />
+  <NewLine UId="368" />
+  <Access Scope="GlobalVariable" UId="369">
+    <Symbol UId="370">
+      <Component Name="Data_Amatamotion" UId="371">
+        <BooleanAttribute Name="HasQuotes" UId="372">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="373" />
+      <Component Name="Discrete_input_7" UId="374" />
+    </Symbol>
+  </Access>
+  <Blank UId="375" />
+  <Token Text=":=" UId="376" />
+  <Blank UId="377" />
+  <Access Scope="GlobalVariable" UId="378">
+    <Symbol UId="379">
+      <Component Name="Data_Modbus" UId="380">
+        <BooleanAttribute Name="HasQuotes" UId="381">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="382" />
+      <Component Name="Buffer_digital_Inputs" UId="383">
+        <Token Text="[" UId="384" />
+        <Access Scope="LiteralConstant" UId="385">
+          <Constant UId="386">
+            <ConstantValue UId="388">6</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="389" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="390" />
+  <NewLine UId="391" />
+  <Access Scope="GlobalVariable" UId="392">
+    <Symbol UId="393">
+      <Component Name="Data_Amatamotion" UId="394">
+        <BooleanAttribute Name="HasQuotes" UId="395">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="396" />
+      <Component Name="Discrete_input_8" UId="397" />
+    </Symbol>
+  </Access>
+  <Blank UId="398" />
+  <Token Text=":=" UId="399" />
+  <Blank UId="400" />
+  <Access Scope="GlobalVariable" UId="401">
+    <Symbol UId="402">
+      <Component Name="Data_Modbus" UId="403">
+        <BooleanAttribute Name="HasQuotes" UId="404">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="405" />
+      <Component Name="Buffer_digital_Inputs" UId="406">
+        <Token Text="[" UId="407" />
+        <Access Scope="LiteralConstant" UId="408">
+          <Constant UId="409">
+            <ConstantValue UId="411">7</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="412" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="413" />
+</StructuredText></NetworkSource>
+          <ProgrammingLanguage>SCL</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="4" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="5" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="6" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="7" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Actualizar entradas modbus</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="8" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="GlobalVariable" UId="21">
+      <Symbol>
+        <Component Name="Man_Auto" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Hora_Inicio_Tolva" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Hora_Abrir_Puertas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Hora_Inicio_Tolva" />
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="25" />
+    <Call UId="26">
+      <CallInfo Name="FB_Fechas_Horas" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="27">
+          <Component Name="FB_Fechas_Horas_DB" />
+        </Instance>
+        <Parameter Name="Hora_inicio_Tolva" Section="Input" Type="DTL" />
+        <Parameter Name="Hora_abrir_puertas" Section="Input" Type="DTL" />
+        <Parameter Name="Hora_cerrar_puertas" Section="Input" Type="DTL" />
+        <Parameter Name="Hora_encender_luz" Section="Input" Type="DTL" />
+        <Parameter Name="Hora_apagar_luz" Section="Input" Type="DTL" />
+        <Parameter Name="Hora_c_puertas" Section="Output" Type="Bool" />
+        <Parameter Name="Hora_a_puertas" Section="Output" Type="Bool" />
+        <Parameter Name="Hora_tolva" Section="Output" Type="Bool" />
+        <Parameter Name="Hora_on_luz" Section="Output" Type="Bool" />
+        <Parameter Name="Hora_off_luz" Section="Output" Type="Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="35">
+      <Powerrail />
+      <NameCon UId="25" Name="in" />
+    </Wire>
+    <Wire UId="36">
+      <IdentCon UId="21" />
+      <NameCon UId="25" Name="operand" />
+    </Wire>
+    <Wire UId="37">
+      <NameCon UId="25" Name="out" />
+      <NameCon UId="26" Name="en" />
+    </Wire>
+    <Wire UId="38">
+      <IdentCon UId="22" />
+      <NameCon UId="26" Name="Hora_inicio_Tolva" />
+    </Wire>
+    <Wire UId="39">
+      <IdentCon UId="23" />
+      <NameCon UId="26" Name="Hora_abrir_puertas" />
+    </Wire>
+    <Wire UId="40">
+      <IdentCon UId="24" />
+      <NameCon UId="26" Name="Hora_cerrar_puertas" />
+    </Wire>
+    <Wire UId="41">
+      <OpenCon UId="28" />
+      <NameCon UId="26" Name="Hora_encender_luz" />
+    </Wire>
+    <Wire UId="42">
+      <OpenCon UId="29" />
+      <NameCon UId="26" Name="Hora_apagar_luz" />
+    </Wire>
+    <Wire UId="43">
+      <NameCon UId="26" Name="Hora_c_puertas" />
+      <OpenCon UId="30" />
+    </Wire>
+    <Wire UId="44">
+      <NameCon UId="26" Name="Hora_a_puertas" />
+      <OpenCon UId="31" />
+    </Wire>
+    <Wire UId="45">
+      <NameCon UId="26" Name="Hora_tolva" />
+      <OpenCon UId="32" />
+    </Wire>
+    <Wire UId="46">
+      <NameCon UId="26" Name="Hora_on_luz" />
+      <OpenCon UId="33" />
+    </Wire>
+    <Wire UId="47">
+      <NameCon UId="26" Name="Hora_off_luz" />
+      <OpenCon UId="34" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="9" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="A" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="B" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="C" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Instancia FB dónde se gestionan las horas</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="D" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="GlobalVariable" UId="21">
+      <Symbol>
+        <Component Name="Man_Auto" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Manual" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Manual" />
+      </Symbol>
+    </Access>
+    <Access Scope="LocalVariable" UId="24">
+      <Symbol>
+        <Component Name="macro_etapa1" />
+      </Symbol>
+    </Access>
+    <Access Scope="LocalVariable" UId="25">
+      <Symbol>
+        <Component Name="macro_etapa2" />
+      </Symbol>
+    </Access>
+    <Access Scope="LocalVariable" UId="26">
+      <Symbol>
+        <Component Name="macro_etapa3" />
+      </Symbol>
+    </Access>
+    <Access Scope="LocalVariable" UId="27">
+      <Symbol>
+        <Component Name="macro_etapa4" />
+      </Symbol>
+    </Access>
+    <Access Scope="LocalVariable" UId="28">
+      <Symbol>
+        <Component Name="macro_etapa5" />
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="29" />
+    <Part Name="Contact" UId="30">
+      <Negated Name="operand" />
+    </Part>
+    <Part Name="Contact" UId="31" />
+    <Part Name="O" UId="32">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Part Name="Coil" UId="33" />
+    <Part Name="Coil" UId="34" />
+    <Part Name="Coil" UId="35" />
+    <Part Name="Coil" UId="36" />
+    <Part Name="Coil" UId="37" />
+  </Parts>
+  <Wires>
+    <Wire UId="38">
+      <Powerrail />
+      <NameCon UId="29" Name="in" />
+      <NameCon UId="31" Name="in" />
+    </Wire>
+    <Wire UId="39">
+      <IdentCon UId="21" />
+      <NameCon UId="29" Name="operand" />
+    </Wire>
+    <Wire UId="40">
+      <NameCon UId="29" Name="out" />
+      <NameCon UId="30" Name="in" />
+    </Wire>
+    <Wire UId="41">
+      <IdentCon UId="22" />
+      <NameCon UId="30" Name="operand" />
+    </Wire>
+    <Wire UId="42">
+      <NameCon UId="30" Name="out" />
+      <NameCon UId="32" Name="in1" />
+    </Wire>
+    <Wire UId="43">
+      <IdentCon UId="23" />
+      <NameCon UId="31" Name="operand" />
+    </Wire>
+    <Wire UId="44">
+      <NameCon UId="31" Name="out" />
+      <NameCon UId="32" Name="in2" />
+    </Wire>
+    <Wire UId="45">
+      <NameCon UId="32" Name="out" />
+      <NameCon UId="33" Name="in" />
+      <NameCon UId="34" Name="in" />
+      <NameCon UId="35" Name="in" />
+      <NameCon UId="36" Name="in" />
+      <NameCon UId="37" Name="in" />
+    </Wire>
+    <Wire UId="46">
+      <IdentCon UId="24" />
+      <NameCon UId="33" Name="operand" />
+    </Wire>
+    <Wire UId="47">
+      <IdentCon UId="25" />
+      <NameCon UId="34" Name="operand" />
+    </Wire>
+    <Wire UId="48">
+      <IdentCon UId="26" />
+      <NameCon UId="35" Name="operand" />
+    </Wire>
+    <Wire UId="49">
+      <IdentCon UId="27" />
+      <NameCon UId="36" Name="operand" />
+    </Wire>
+    <Wire UId="50">
+      <IdentCon UId="28" />
+      <NameCon UId="37" Name="operand" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="E" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="F" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="10" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="11" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Activar macroetapas</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="12" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="LocalVariable" UId="21">
+      <Symbol>
+        <Component Name="macro_etapa1" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="FB_Fechas_Horas_DB" />
+        <Component Name="Hora_tolva" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Tolva" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="Tolva_FC" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="RLAux1_Tolva" />
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="26" />
+    <Part Name="Contact" UId="27" />
+    <Part Name="Contact" UId="28" />
+    <Part Name="O" UId="29">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Call UId="30">
+      <CallInfo Name="FB_Tolva" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="31">
+          <Component Name="FB_Tolva_DB" />
+        </Instance>
+        <Parameter Name="Start" Section="Input" Type="Bool" />
+        <Parameter Name="FC_tolva" Section="Input" Type="Bool" />
+        <Parameter Name="Motor_tolva" Section="Output" Type="Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="32">
+      <Powerrail />
+      <NameCon UId="26" Name="in" />
+      <NameCon UId="27" Name="in" />
+      <NameCon UId="28" Name="in" />
+    </Wire>
+    <Wire UId="33">
+      <IdentCon UId="21" />
+      <NameCon UId="26" Name="operand" />
+    </Wire>
+    <Wire UId="34">
+      <NameCon UId="26" Name="out" />
+      <NameCon UId="30" Name="en" />
+    </Wire>
+    <Wire UId="35">
+      <IdentCon UId="22" />
+      <NameCon UId="27" Name="operand" />
+    </Wire>
+    <Wire UId="36">
+      <NameCon UId="27" Name="out" />
+      <NameCon UId="29" Name="in1" />
+    </Wire>
+    <Wire UId="37">
+      <IdentCon UId="23" />
+      <NameCon UId="28" Name="operand" />
+    </Wire>
+    <Wire UId="38">
+      <NameCon UId="28" Name="out" />
+      <NameCon UId="29" Name="in2" />
+    </Wire>
+    <Wire UId="39">
+      <NameCon UId="29" Name="out" />
+      <NameCon UId="30" Name="Start" />
+    </Wire>
+    <Wire UId="40">
+      <IdentCon UId="24" />
+      <NameCon UId="30" Name="FC_tolva" />
+    </Wire>
+    <Wire UId="41">
+      <NameCon UId="30" Name="Motor_tolva" />
+      <IdentCon UId="25" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="13" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="14" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="15" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="16" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Gestión Tolva</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="17" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="LocalVariable" UId="21">
+      <Symbol>
+        <Component Name="macro_etapa2" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="Tolva_FC" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Tiempo_Alimentacion" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="RLAux2_Circuito_Alim" />
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="25" />
+    <Call UId="26">
+      <CallInfo Name="FB_Circuito_Alimentacion" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="27">
+          <Component Name="FB_Circuito_Alimentacion_DB" />
+        </Instance>
+        <Parameter Name="Start" Section="Input" Type="Bool" />
+        <Parameter Name="Tiempo_alimentacion" Section="Input" Type="Int" />
+        <Parameter Name="Motor_alimentacion" Section="Output" Type="Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="28">
+      <Powerrail />
+      <NameCon UId="25" Name="in" />
+    </Wire>
+    <Wire UId="29">
+      <IdentCon UId="21" />
+      <NameCon UId="25" Name="operand" />
+    </Wire>
+    <Wire UId="30">
+      <NameCon UId="25" Name="out" />
+      <NameCon UId="26" Name="en" />
+    </Wire>
+    <Wire UId="31">
+      <IdentCon UId="22" />
+      <NameCon UId="26" Name="Start" />
+    </Wire>
+    <Wire UId="32">
+      <IdentCon UId="23" />
+      <NameCon UId="26" Name="Tiempo_alimentacion" />
+    </Wire>
+    <Wire UId="33">
+      <NameCon UId="26" Name="Motor_alimentacion" />
+      <IdentCon UId="24" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="18" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="19" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="1A" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="1B" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Gestión Circuito Alimentación</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="1C" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="LocalVariable" UId="21">
+      <Symbol>
+        <Component Name="macro_etapa3" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="abrir_ventanas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Ventanas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="cerrar_ventanas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Ventanas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="26">
+      <Symbol>
+        <Component Name="Data_Amatamotion" />
+        <Component Name="Analog_input_1" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="27">
+      <Symbol>
+        <Component Name="Data_Amatamotion" />
+        <Component Name="Analog_input_2" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="28">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Pot_vent_max" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="29">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Pot_vent_min" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="30">
+      <Symbol>
+        <Component Name="RLAux3_Ventanas_Subir" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="31">
+      <Symbol>
+        <Component Name="RLAux4_Ventanas_Bajar" />
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="32" />
+    <Part Name="Contact" UId="33" />
+    <Part Name="Contact" UId="34" />
+    <Part Name="O" UId="35">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Part Name="Contact" UId="36" />
+    <Part Name="Contact" UId="37">
+      <Negated Name="operand" />
+    </Part>
+    <Part Name="O" UId="38">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Call UId="39">
+      <CallInfo Name="FB_Ventanas" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="40">
+          <Component Name="FB_Ventanas_DB" />
+        </Instance>
+        <Parameter Name="Abrir" Section="Input" Type="Bool" />
+        <Parameter Name="Potenciometro_ven_1" Section="Input" Type="Int" />
+        <Parameter Name="Potenciometro_ven_2" Section="Input" Type="Int" />
+        <Parameter Name="Cerrar" Section="Input" Type="Bool" />
+        <Parameter Name="Pot_max" Section="Input" Type="Int" />
+        <Parameter Name="Pot_menos" Section="Input" Type="Int" />
+        <Parameter Name="Salida_todo_nada_abrir" Section="Output" Type="Bool" />
+        <Parameter Name="Salida_todo_nada_cerrar" Section="Output" Type="Bool" />
+        <Parameter Name="Salida_analog_abrir" Section="Output" Type="Word" />
+        <Parameter Name="Salida_analog_cerrar" Section="Output" Type="Word" />
+        <Parameter Name="Estado" Section="Output" Type="Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="44">
+      <Powerrail />
+      <NameCon UId="32" Name="in" />
+      <NameCon UId="33" Name="in" />
+      <NameCon UId="34" Name="in" />
+      <NameCon UId="36" Name="in" />
+      <NameCon UId="37" Name="in" />
+    </Wire>
+    <Wire UId="45">
+      <IdentCon UId="21" />
+      <NameCon UId="32" Name="operand" />
+    </Wire>
+    <Wire UId="46">
+      <NameCon UId="32" Name="out" />
+      <NameCon UId="39" Name="en" />
+    </Wire>
+    <Wire UId="47">
+      <IdentCon UId="22" />
+      <NameCon UId="33" Name="operand" />
+    </Wire>
+    <Wire UId="48">
+      <NameCon UId="33" Name="out" />
+      <NameCon UId="35" Name="in1" />
+    </Wire>
+    <Wire UId="49">
+      <IdentCon UId="23" />
+      <NameCon UId="34" Name="operand" />
+    </Wire>
+    <Wire UId="50">
+      <NameCon UId="34" Name="out" />
+      <NameCon UId="35" Name="in2" />
+    </Wire>
+    <Wire UId="51">
+      <NameCon UId="35" Name="out" />
+      <NameCon UId="39" Name="Abrir" />
+    </Wire>
+    <Wire UId="52">
+      <IdentCon UId="24" />
+      <NameCon UId="36" Name="operand" />
+    </Wire>
+    <Wire UId="53">
+      <NameCon UId="36" Name="out" />
+      <NameCon UId="38" Name="in1" />
+    </Wire>
+    <Wire UId="54">
+      <IdentCon UId="25" />
+      <NameCon UId="37" Name="operand" />
+    </Wire>
+    <Wire UId="55">
+      <NameCon UId="37" Name="out" />
+      <NameCon UId="38" Name="in2" />
+    </Wire>
+    <Wire UId="56">
+      <NameCon UId="38" Name="out" />
+      <NameCon UId="39" Name="Cerrar" />
+    </Wire>
+    <Wire UId="57">
+      <IdentCon UId="26" />
+      <NameCon UId="39" Name="Potenciometro_ven_1" />
+    </Wire>
+    <Wire UId="58">
+      <IdentCon UId="27" />
+      <NameCon UId="39" Name="Potenciometro_ven_2" />
+    </Wire>
+    <Wire UId="59">
+      <IdentCon UId="28" />
+      <NameCon UId="39" Name="Pot_max" />
+    </Wire>
+    <Wire UId="60">
+      <IdentCon UId="29" />
+      <NameCon UId="39" Name="Pot_menos" />
+    </Wire>
+    <Wire UId="61">
+      <NameCon UId="39" Name="Salida_todo_nada_abrir" />
+      <IdentCon UId="30" />
+    </Wire>
+    <Wire UId="62">
+      <NameCon UId="39" Name="Salida_todo_nada_cerrar" />
+      <IdentCon UId="31" />
+    </Wire>
+    <Wire UId="63">
+      <NameCon UId="39" Name="Salida_analog_abrir" />
+      <OpenCon UId="41" />
+    </Wire>
+    <Wire UId="64">
+      <NameCon UId="39" Name="Salida_analog_cerrar" />
+      <OpenCon UId="42" />
+    </Wire>
+    <Wire UId="65">
+      <NameCon UId="39" Name="Estado" />
+      <OpenCon UId="43" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="1D" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="1E" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="1F" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="20" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Gestión Ventanas</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="21" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="LocalVariable" UId="21">
+      <Symbol>
+        <Component Name="macro_etapa4" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="FB_Fechas_Horas_DB" />
+        <Component Name="Hora_a_puertas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Puertas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="FB_Fechas_Horas_DB" />
+        <Component Name="Hora_c_puertas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Puertas" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="26">
+      <Symbol>
+        <Component Name="Data_Amatamotion" />
+        <Component Name="Analog_input_3" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="27">
+      <Symbol>
+        <Component Name="Data_Amatamotion" />
+        <Component Name="Analog_input_4" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="28">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Pot_pue_max" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="29">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Pot_pue_min" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="30">
+      <Symbol>
+        <Component Name="RLAux5_Puertas_Subir" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="31">
+      <Symbol>
+        <Component Name="RLAux6_Puertas_Bajar" />
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="32" />
+    <Part Name="Contact" UId="33" />
+    <Part Name="Contact" UId="34" />
+    <Part Name="O" UId="35">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Part Name="Contact" UId="36" />
+    <Part Name="Contact" UId="37">
+      <Negated Name="operand" />
+    </Part>
+    <Part Name="O" UId="38">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Call UId="39">
+      <CallInfo Name="FB_Puertas" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="40">
+          <Component Name="FB_Puertas_DB" />
+        </Instance>
+        <Parameter Name="Abrir" Section="Input" Type="Bool" />
+        <Parameter Name="Potenciometro_pue_1" Section="Input" Type="Int" />
+        <Parameter Name="Potenciometro_pue_2" Section="Input" Type="Int" />
+        <Parameter Name="Cerrar" Section="Input" Type="Bool" />
+        <Parameter Name="Pot_max" Section="Input" Type="Int" />
+        <Parameter Name="Pot_menos" Section="Input" Type="Int" />
+        <Parameter Name="Salida_todo_nada_abrir" Section="Output" Type="Bool" />
+        <Parameter Name="Salida_todo_nada_cerrar" Section="Output" Type="Bool" />
+        <Parameter Name="Salida_analog_abrir" Section="Output" Type="Word" />
+        <Parameter Name="Salida_analog_cerrar" Section="Output" Type="Word" />
+        <Parameter Name="Estado" Section="Output" Type="Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="44">
+      <Powerrail />
+      <NameCon UId="32" Name="in" />
+      <NameCon UId="33" Name="in" />
+      <NameCon UId="34" Name="in" />
+      <NameCon UId="36" Name="in" />
+      <NameCon UId="37" Name="in" />
+    </Wire>
+    <Wire UId="45">
+      <IdentCon UId="21" />
+      <NameCon UId="32" Name="operand" />
+    </Wire>
+    <Wire UId="46">
+      <NameCon UId="32" Name="out" />
+      <NameCon UId="39" Name="en" />
+    </Wire>
+    <Wire UId="47">
+      <IdentCon UId="22" />
+      <NameCon UId="33" Name="operand" />
+    </Wire>
+    <Wire UId="48">
+      <NameCon UId="33" Name="out" />
+      <NameCon UId="35" Name="in1" />
+    </Wire>
+    <Wire UId="49">
+      <IdentCon UId="23" />
+      <NameCon UId="34" Name="operand" />
+    </Wire>
+    <Wire UId="50">
+      <NameCon UId="34" Name="out" />
+      <NameCon UId="35" Name="in2" />
+    </Wire>
+    <Wire UId="51">
+      <NameCon UId="35" Name="out" />
+      <NameCon UId="39" Name="Abrir" />
+    </Wire>
+    <Wire UId="52">
+      <IdentCon UId="24" />
+      <NameCon UId="36" Name="operand" />
+    </Wire>
+    <Wire UId="53">
+      <NameCon UId="36" Name="out" />
+      <NameCon UId="38" Name="in1" />
+    </Wire>
+    <Wire UId="54">
+      <IdentCon UId="25" />
+      <NameCon UId="37" Name="operand" />
+    </Wire>
+    <Wire UId="55">
+      <NameCon UId="37" Name="out" />
+      <NameCon UId="38" Name="in2" />
+    </Wire>
+    <Wire UId="56">
+      <NameCon UId="38" Name="out" />
+      <NameCon UId="39" Name="Cerrar" />
+    </Wire>
+    <Wire UId="57">
+      <IdentCon UId="26" />
+      <NameCon UId="39" Name="Potenciometro_pue_1" />
+    </Wire>
+    <Wire UId="58">
+      <IdentCon UId="27" />
+      <NameCon UId="39" Name="Potenciometro_pue_2" />
+    </Wire>
+    <Wire UId="59">
+      <IdentCon UId="28" />
+      <NameCon UId="39" Name="Pot_max" />
+    </Wire>
+    <Wire UId="60">
+      <IdentCon UId="29" />
+      <NameCon UId="39" Name="Pot_menos" />
+    </Wire>
+    <Wire UId="61">
+      <NameCon UId="39" Name="Salida_todo_nada_abrir" />
+      <IdentCon UId="30" />
+    </Wire>
+    <Wire UId="62">
+      <NameCon UId="39" Name="Salida_todo_nada_cerrar" />
+      <IdentCon UId="31" />
+    </Wire>
+    <Wire UId="63">
+      <NameCon UId="39" Name="Salida_analog_abrir" />
+      <OpenCon UId="41" />
+    </Wire>
+    <Wire UId="64">
+      <NameCon UId="39" Name="Salida_analog_cerrar" />
+      <OpenCon UId="42" />
+    </Wire>
+    <Wire UId="65">
+      <NameCon UId="39" Name="Estado" />
+      <OpenCon UId="43" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="22" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="23" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="24" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="25" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Gestión Puertas</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="26" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="LocalVariable" UId="21">
+      <Symbol>
+        <Component Name="macro_etapa4" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="FB_Fechas_Horas_DB" />
+        <Component Name="Hora_on_luz" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Luz" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="FB_Fechas_Horas_DB" />
+        <Component Name="Hora_off_luz" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="Variable_HMIWeb" />
+        <Component Name="Web_Luz" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="26">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="Buffer_coils" AccessModifier="Array">
+          <Access Scope="LiteralConstant">
+            <Constant>
+              <ConstantType>DInt</ConstantType>
+              <ConstantValue>0</ConstantValue>
+            </Constant>
+          </Access>
+        </Component>
+      </Symbol>
+    </Access>
+    <Part Name="Contact" UId="27" />
+    <Part Name="Contact" UId="28" />
+    <Part Name="Contact" UId="29" />
+    <Part Name="O" UId="30">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Part Name="Contact" UId="31" />
+    <Part Name="Contact" UId="32">
+      <Negated Name="operand" />
+    </Part>
+    <Part Name="O" UId="33">
+      <TemplateValue Name="Card" Type="Cardinality">2</TemplateValue>
+    </Part>
+    <Call UId="34">
+      <CallInfo Name="FB_Luz" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="35">
+          <Component Name="FB_Luz_DB" />
+        </Instance>
+        <Parameter Name="Hora_encender" Section="Input" Type="Bool" />
+        <Parameter Name="Hora_apagar" Section="Input" Type="Bool" />
+        <Parameter Name="Luz" Section="Output" Type="Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="36">
+      <Powerrail />
+      <NameCon UId="27" Name="in" />
+      <NameCon UId="28" Name="in" />
+      <NameCon UId="29" Name="in" />
+      <NameCon UId="31" Name="in" />
+      <NameCon UId="32" Name="in" />
+    </Wire>
+    <Wire UId="37">
+      <IdentCon UId="21" />
+      <NameCon UId="27" Name="operand" />
+    </Wire>
+    <Wire UId="38">
+      <NameCon UId="27" Name="out" />
+      <NameCon UId="34" Name="en" />
+    </Wire>
+    <Wire UId="39">
+      <IdentCon UId="22" />
+      <NameCon UId="28" Name="operand" />
+    </Wire>
+    <Wire UId="40">
+      <NameCon UId="28" Name="out" />
+      <NameCon UId="30" Name="in1" />
+    </Wire>
+    <Wire UId="41">
+      <IdentCon UId="23" />
+      <NameCon UId="29" Name="operand" />
+    </Wire>
+    <Wire UId="42">
+      <NameCon UId="29" Name="out" />
+      <NameCon UId="30" Name="in2" />
+    </Wire>
+    <Wire UId="43">
+      <NameCon UId="30" Name="out" />
+      <NameCon UId="34" Name="Hora_encender" />
+    </Wire>
+    <Wire UId="44">
+      <IdentCon UId="24" />
+      <NameCon UId="31" Name="operand" />
+    </Wire>
+    <Wire UId="45">
+      <NameCon UId="31" Name="out" />
+      <NameCon UId="33" Name="in1" />
+    </Wire>
+    <Wire UId="46">
+      <IdentCon UId="25" />
+      <NameCon UId="32" Name="operand" />
+    </Wire>
+    <Wire UId="47">
+      <NameCon UId="32" Name="out" />
+      <NameCon UId="33" Name="in2" />
+    </Wire>
+    <Wire UId="48">
+      <NameCon UId="33" Name="out" />
+      <NameCon UId="34" Name="Hora_apagar" />
+    </Wire>
+    <Wire UId="49">
+      <NameCon UId="34" Name="Luz" />
+      <IdentCon UId="26" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="27" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="28" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="29" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="2A" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Gestión Luz</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="2B" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v5">
+  <Parts>
+    <Access Scope="GlobalVariable" UId="21">
+      <Symbol>
+        <Component Name="Clock_1Hz" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="b_disconect" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="Buffer_digital_Inputs" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="Buffer_input_registers" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="Buffer_holding_registers" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="26">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="Buffer_coils" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="27">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="b_done" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="28">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="b_busy" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="29">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="b_error" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="30">
+      <Symbol>
+        <Component Name="Data_Modbus" />
+        <Component Name="w_status" />
+      </Symbol>
+    </Access>
+    <Call UId="31">
+      <CallInfo Name="FB_Modbus" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="32">
+          <Component Name="FB_Modbus_DB" />
+        </Instance>
+        <Parameter Name="b_req" Section="Input" Type="Bool" />
+        <Parameter Name="b_disconnect" Section="Input" Type="Bool" />
+        <Parameter Name="b_done" Section="Output" Type="Array[0..3] of Bool" />
+        <Parameter Name="b_busy" Section="Output" Type="Array[0..3] of Bool" />
+        <Parameter Name="b_error" Section="Output" Type="Array[0..3] of Bool" />
+        <Parameter Name="w_status" Section="Output" Type="Array[0..3] of Word" />
+        <Parameter Name="data_ptr_digital_inputs" Section="InOut" Type="Array[0..7] of Bool" />
+        <Parameter Name="data_ptr_input_registers" Section="InOut" Type="Array[0..5] of Word" />
+        <Parameter Name="data_ptr_holding_registers" Section="InOut" Type="Array[0..1] of Word" />
+        <Parameter Name="data_ptr_coils" Section="InOut" Type="Array[0..7] of Bool" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="33">
+      <Powerrail />
+      <NameCon UId="31" Name="en" />
+    </Wire>
+    <Wire UId="34">
+      <IdentCon UId="21" />
+      <NameCon UId="31" Name="b_req" />
+    </Wire>
+    <Wire UId="35">
+      <IdentCon UId="22" />
+      <NameCon UId="31" Name="b_disconnect" />
+    </Wire>
+    <Wire UId="36">
+      <IdentCon UId="23" />
+      <NameCon UId="31" Name="data_ptr_digital_inputs" />
+    </Wire>
+    <Wire UId="37">
+      <IdentCon UId="24" />
+      <NameCon UId="31" Name="data_ptr_input_registers" />
+    </Wire>
+    <Wire UId="38">
+      <IdentCon UId="25" />
+      <NameCon UId="31" Name="data_ptr_holding_registers" />
+    </Wire>
+    <Wire UId="39">
+      <IdentCon UId="26" />
+      <NameCon UId="31" Name="data_ptr_coils" />
+    </Wire>
+    <Wire UId="40">
+      <NameCon UId="31" Name="b_done" />
+      <IdentCon UId="27" />
+    </Wire>
+    <Wire UId="41">
+      <NameCon UId="31" Name="b_busy" />
+      <IdentCon UId="28" />
+    </Wire>
+    <Wire UId="42">
+      <NameCon UId="31" Name="b_error" />
+      <IdentCon UId="29" />
+    </Wire>
+    <Wire UId="43">
+      <NameCon UId="31" Name="w_status" />
+      <IdentCon UId="30" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="2C" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="2D" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="2E" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="2F" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Gestión Modbus</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="30" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><StructuredText xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/StructuredText/v4">
+  <Access Scope="GlobalVariable" UId="21">
+    <Symbol UId="22">
+      <Component Name="Data_Amatamotion" UId="23">
+        <BooleanAttribute Name="HasQuotes" UId="24">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="25" />
+      <Component Name="Analog_output_1" UId="26" />
+    </Symbol>
+  </Access>
+  <Blank UId="27" />
+  <Token Text=":=" UId="28" />
+  <Blank UId="29" />
+  <Access Scope="Call" UId="30">
+    <Instruction Name="INT_TO_REAL" UId="31">
+      <Token Text="(" UId="32" />
+      <NamelessParameter UId="33">
+        <Access Scope="Call" UId="34">
+          <Instruction Name="WORD_TO_INT" UId="35">
+            <Token Text="(" UId="36" />
+            <NamelessParameter UId="37">
+              <Access Scope="GlobalVariable" UId="38">
+                <Symbol UId="39">
+                  <Component Name="Data_Modbus" UId="40">
+                    <BooleanAttribute Name="HasQuotes" UId="41">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="42" />
+                  <Component Name="Buffer_holding_registers" UId="43">
+                    <Token Text="[" UId="44" />
+                    <Access Scope="LiteralConstant" UId="45">
+                      <Constant UId="46">
+                        <ConstantValue UId="48">0</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="49" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="51" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="53" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="54" />
+  <NewLine UId="55" />
+  <Access Scope="GlobalVariable" UId="56">
+    <Symbol UId="57">
+      <Component Name="Data_Amatamotion" UId="58">
+        <BooleanAttribute Name="HasQuotes" UId="59">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="60" />
+      <Component Name="Analog_output_2" UId="61" />
+    </Symbol>
+  </Access>
+  <Blank UId="62" />
+  <Token Text=":=" UId="63" />
+  <Blank UId="64" />
+  <Access Scope="Call" UId="65">
+    <Instruction Name="INT_TO_REAL" UId="66">
+      <Token Text="(" UId="67" />
+      <NamelessParameter UId="68">
+        <Access Scope="Call" UId="69">
+          <Instruction Name="WORD_TO_INT" UId="70">
+            <Token Text="(" UId="71" />
+            <NamelessParameter UId="72">
+              <Access Scope="GlobalVariable" UId="73">
+                <Symbol UId="74">
+                  <Component Name="Data_Modbus" UId="75">
+                    <BooleanAttribute Name="HasQuotes" UId="76">true</BooleanAttribute>
+                  </Component>
+                  <Token Text="." UId="77" />
+                  <Component Name="Buffer_holding_registers" UId="78">
+                    <Token Text="[" UId="79" />
+                    <Access Scope="LiteralConstant" UId="80">
+                      <Constant UId="81">
+                        <ConstantValue UId="83">1</ConstantValue>
+                      </Constant>
+                    </Access>
+                    <Token Text="]" UId="84" />
+                  </Component>
+                </Symbol>
+              </Access>
+            </NamelessParameter>
+            <Token Text=")" UId="86" />
+          </Instruction>
+        </Access>
+      </NamelessParameter>
+      <Token Text=")" UId="88" />
+    </Instruction>
+  </Access>
+  <Token Text=";" UId="89" />
+  <NewLine UId="90" />
+  <Access Scope="GlobalVariable" UId="91">
+    <Symbol UId="92">
+      <Component Name="Data_Amatamotion" UId="93">
+        <BooleanAttribute Name="HasQuotes" UId="94">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="95" />
+      <Component Name="Coil_1" UId="96" />
+    </Symbol>
+  </Access>
+  <Blank UId="97" />
+  <Token Text=":=" UId="98" />
+  <Blank UId="99" />
+  <Access Scope="GlobalVariable" UId="100">
+    <Symbol UId="101">
+      <Component Name="Data_Modbus" UId="102">
+        <BooleanAttribute Name="HasQuotes" UId="103">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="104" />
+      <Component Name="Buffer_coils" UId="105">
+        <Token Text="[" UId="106" />
+        <Access Scope="LiteralConstant" UId="107">
+          <Constant UId="108">
+            <ConstantValue UId="110">0</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="111" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="112" />
+  <NewLine UId="113" />
+  <Access Scope="GlobalVariable" UId="114">
+    <Symbol UId="115">
+      <Component Name="Data_Amatamotion" UId="116">
+        <BooleanAttribute Name="HasQuotes" UId="117">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="118" />
+      <Component Name="Coil_2" UId="119" />
+    </Symbol>
+  </Access>
+  <Blank UId="120" />
+  <Token Text=":=" UId="121" />
+  <Blank UId="122" />
+  <Access Scope="GlobalVariable" UId="123">
+    <Symbol UId="124">
+      <Component Name="Data_Modbus" UId="125">
+        <BooleanAttribute Name="HasQuotes" UId="126">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="127" />
+      <Component Name="Buffer_coils" UId="128">
+        <Token Text="[" UId="129" />
+        <Access Scope="LiteralConstant" UId="130">
+          <Constant UId="131">
+            <ConstantValue UId="133">1</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="134" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="135" />
+  <NewLine UId="136" />
+  <Access Scope="GlobalVariable" UId="137">
+    <Symbol UId="138">
+      <Component Name="Data_Amatamotion" UId="139">
+        <BooleanAttribute Name="HasQuotes" UId="140">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="141" />
+      <Component Name="Coil_3" UId="142" />
+    </Symbol>
+  </Access>
+  <Blank UId="143" />
+  <Token Text=":=" UId="144" />
+  <Blank UId="145" />
+  <Access Scope="GlobalVariable" UId="146">
+    <Symbol UId="147">
+      <Component Name="Data_Modbus" UId="148">
+        <BooleanAttribute Name="HasQuotes" UId="149">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="150" />
+      <Component Name="Buffer_coils" UId="151">
+        <Token Text="[" UId="152" />
+        <Access Scope="LiteralConstant" UId="153">
+          <Constant UId="154">
+            <ConstantValue UId="156">2</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="157" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="158" />
+  <NewLine UId="159" />
+  <Access Scope="GlobalVariable" UId="160">
+    <Symbol UId="161">
+      <Component Name="Data_Amatamotion" UId="162">
+        <BooleanAttribute Name="HasQuotes" UId="163">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="164" />
+      <Component Name="Coil_4" UId="165" />
+    </Symbol>
+  </Access>
+  <Blank UId="166" />
+  <Token Text=":=" UId="167" />
+  <Blank UId="168" />
+  <Access Scope="GlobalVariable" UId="169">
+    <Symbol UId="170">
+      <Component Name="Data_Modbus" UId="171">
+        <BooleanAttribute Name="HasQuotes" UId="172">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="173" />
+      <Component Name="Buffer_coils" UId="174">
+        <Token Text="[" UId="175" />
+        <Access Scope="LiteralConstant" UId="176">
+          <Constant UId="177">
+            <ConstantValue UId="179">3</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="180" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="181" />
+  <NewLine UId="182" />
+  <Access Scope="GlobalVariable" UId="183">
+    <Symbol UId="184">
+      <Component Name="Data_Amatamotion" UId="185">
+        <BooleanAttribute Name="HasQuotes" UId="186">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="187" />
+      <Component Name="Coil_5" UId="188" />
+    </Symbol>
+  </Access>
+  <Blank UId="189" />
+  <Token Text=":=" UId="190" />
+  <Blank UId="191" />
+  <Access Scope="GlobalVariable" UId="192">
+    <Symbol UId="193">
+      <Component Name="Data_Modbus" UId="194">
+        <BooleanAttribute Name="HasQuotes" UId="195">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="196" />
+      <Component Name="Buffer_coils" UId="197">
+        <Token Text="[" UId="198" />
+        <Access Scope="LiteralConstant" UId="199">
+          <Constant UId="200">
+            <ConstantValue UId="202">4</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="203" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="204" />
+  <NewLine UId="205" />
+  <Access Scope="GlobalVariable" UId="206">
+    <Symbol UId="207">
+      <Component Name="Data_Amatamotion" UId="208">
+        <BooleanAttribute Name="HasQuotes" UId="209">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="210" />
+      <Component Name="Coil_6" UId="211" />
+    </Symbol>
+  </Access>
+  <Blank UId="212" />
+  <Token Text=":=" UId="213" />
+  <Blank UId="214" />
+  <Access Scope="GlobalVariable" UId="215">
+    <Symbol UId="216">
+      <Component Name="Data_Modbus" UId="217">
+        <BooleanAttribute Name="HasQuotes" UId="218">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="219" />
+      <Component Name="Buffer_coils" UId="220">
+        <Token Text="[" UId="221" />
+        <Access Scope="LiteralConstant" UId="222">
+          <Constant UId="223">
+            <ConstantValue UId="225">5</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="226" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="227" />
+  <NewLine UId="228" />
+  <Access Scope="GlobalVariable" UId="229">
+    <Symbol UId="230">
+      <Component Name="Data_Amatamotion" UId="231">
+        <BooleanAttribute Name="HasQuotes" UId="232">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="233" />
+      <Component Name="Coil_7" UId="234" />
+    </Symbol>
+  </Access>
+  <Blank UId="235" />
+  <Token Text=":=" UId="236" />
+  <Blank UId="237" />
+  <Access Scope="GlobalVariable" UId="238">
+    <Symbol UId="239">
+      <Component Name="Data_Modbus" UId="240">
+        <BooleanAttribute Name="HasQuotes" UId="241">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="242" />
+      <Component Name="Buffer_coils" UId="243">
+        <Token Text="[" UId="244" />
+        <Access Scope="LiteralConstant" UId="245">
+          <Constant UId="246">
+            <ConstantValue UId="248">6</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="249" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="250" />
+  <NewLine UId="251" />
+  <Access Scope="GlobalVariable" UId="252">
+    <Symbol UId="253">
+      <Component Name="Data_Amatamotion" UId="254">
+        <BooleanAttribute Name="HasQuotes" UId="255">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="256" />
+      <Component Name="Coil_8" UId="257" />
+    </Symbol>
+  </Access>
+  <Blank UId="258" />
+  <Token Text=":=" UId="259" />
+  <Blank UId="260" />
+  <Access Scope="GlobalVariable" UId="261">
+    <Symbol UId="262">
+      <Component Name="Data_Modbus" UId="263">
+        <BooleanAttribute Name="HasQuotes" UId="264">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="265" />
+      <Component Name="Buffer_coils" UId="266">
+        <Token Text="[" UId="267" />
+        <Access Scope="LiteralConstant" UId="268">
+          <Constant UId="269">
+            <ConstantValue UId="271">7</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="272" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="273" />
+</StructuredText></NetworkSource>
+          <ProgrammingLanguage>SCL</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="31" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="32" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="33" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="34" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Asignar salidas modbus a variables de proceso</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <SW.Blocks.CompileUnit ID="35" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><StructuredText xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/StructuredText/v4">
+  <Access Scope="GlobalVariable" UId="21">
+    <Symbol UId="22">
+      <Component Name="Variable_HMIWeb" UId="23">
+        <BooleanAttribute Name="HasQuotes" UId="24">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="25" />
+      <Component Name="Web_Estado_Tolva" UId="26" />
+    </Symbol>
+  </Access>
+  <Blank UId="27" />
+  <Token Text=":=" UId="28" />
+  <Blank UId="29" />
+  <Access Scope="GlobalVariable" UId="30">
+    <Symbol UId="31">
+      <Component Name="RLAux1_Tolva" UId="32">
+        <BooleanAttribute Name="HasQuotes" UId="33">true</BooleanAttribute>
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="34" />
+  <NewLine UId="35" />
+  <Access Scope="GlobalVariable" UId="36">
+    <Symbol UId="37">
+      <Component Name="Variable_HMIWeb" UId="38">
+        <BooleanAttribute Name="HasQuotes" UId="39">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="40" />
+      <Component Name="Web_Estado_Circuito_Alim" UId="41" />
+    </Symbol>
+  </Access>
+  <Blank UId="42" />
+  <Token Text=":=" UId="43" />
+  <Blank UId="44" />
+  <Access Scope="GlobalVariable" UId="45">
+    <Symbol UId="46">
+      <Component Name="RLAux2_Circuito_Alim" UId="47">
+        <BooleanAttribute Name="HasQuotes" UId="48">true</BooleanAttribute>
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="49" />
+  <NewLine UId="50" />
+  <Access Scope="GlobalVariable" UId="51">
+    <Symbol UId="52">
+      <Component Name="Variable_HMIWeb" UId="53">
+        <BooleanAttribute Name="HasQuotes" UId="54">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="55" />
+      <Component Name="Web_Estado_Ventanas" UId="56" />
+    </Symbol>
+  </Access>
+  <Blank UId="57" />
+  <Token Text=":=" UId="58" />
+  <Blank UId="59" />
+  <Access Scope="GlobalVariable" UId="60">
+    <Symbol UId="61">
+      <Component Name="FB_Ventanas_DB" UId="62">
+        <BooleanAttribute Name="HasQuotes" UId="63">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="64" />
+      <Component Name="Estado" UId="65" />
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="66" />
+  <NewLine UId="67" />
+  <Access Scope="GlobalVariable" UId="68">
+    <Symbol UId="69">
+      <Component Name="Variable_HMIWeb" UId="70">
+        <BooleanAttribute Name="HasQuotes" UId="71">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="72" />
+      <Component Name="Web_Estado_Puertas" UId="73" />
+    </Symbol>
+  </Access>
+  <Blank UId="74" />
+  <Token Text=":=" UId="75" />
+  <Blank UId="76" />
+  <Access Scope="GlobalVariable" UId="77">
+    <Symbol UId="78">
+      <Component Name="FB_Puertas_DB" UId="79">
+        <BooleanAttribute Name="HasQuotes" UId="80">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="81" />
+      <Component Name="Estado" UId="82" />
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="83" />
+  <NewLine UId="84" />
+  <Access Scope="GlobalVariable" UId="85">
+    <Symbol UId="86">
+      <Component Name="Variable_HMIWeb" UId="87">
+        <BooleanAttribute Name="HasQuotes" UId="88">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="89" />
+      <Component Name="Web_Estado_Luz" UId="90" />
+    </Symbol>
+  </Access>
+  <Blank UId="91" />
+  <Token Text=":=" UId="92" />
+  <Blank UId="93" />
+  <Access Scope="GlobalVariable" UId="94">
+    <Symbol UId="95">
+      <Component Name="Data_Modbus" UId="96">
+        <BooleanAttribute Name="HasQuotes" UId="97">true</BooleanAttribute>
+      </Component>
+      <Token Text="." UId="98" />
+      <Component Name="Buffer_coils" UId="99">
+        <Token Text="[" UId="100" />
+        <Access Scope="LiteralConstant" UId="101">
+          <Constant UId="102">
+            <ConstantValue UId="104">0</ConstantValue>
+          </Constant>
+        </Access>
+        <Token Text="]" UId="105" />
+      </Component>
+    </Symbol>
+  </Access>
+  <Token Text=";" UId="106" />
+</StructuredText></NetworkSource>
+          <ProgrammingLanguage>SCL</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="36" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="37" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="38" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="39" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Asignar salidas a Variable_HMIWeb para ver estado en servidor web</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <MultilingualText ID="3A" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="3B" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text>"Main Program Sweep (Cycle)"</Text>
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.OB>
+</Document>

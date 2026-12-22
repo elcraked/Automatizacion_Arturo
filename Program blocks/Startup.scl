@@ -1,0 +1,19 @@
+﻿ORGANIZATION_BLOCK "Startup"
+TITLE = "Complete Restart"
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+
+BEGIN
+	"Variable_HMIWeb".Web_Hora_Abrir_Puertas.HOUR := 9;
+	"Variable_HMIWeb".Web_Hora_Abrir_Puertas.MINUTE := 0;
+	"Variable_HMIWeb".Web_Hora_Abrir_Puertas.SECOND := 0;
+	
+	"Variable_HMIWeb".Web_Hora_Cerrar_Puertas.HOUR := 18;
+	"Variable_HMIWeb".Web_Hora_Cerrar_Puertas.MINUTE := 0;
+	"Variable_HMIWeb".Web_Hora_Cerrar_Puertas.SECOND := 0;
+	
+	"Variable_HMIWeb".Web_Hora_Inicio_Tolva.HOUR := 9;
+	"Variable_HMIWeb".Web_Hora_Inicio_Tolva.MINUTE := 0;
+	"Variable_HMIWeb".Web_Hora_Inicio_Tolva.SECOND := 0;
+END_ORGANIZATION_BLOCK
+

@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V20" />
+  <SW.Blocks.GlobalDB ID="0">
+    <AttributeList>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
+  <Section Name="Static">
+    <Member Name="Analog_output_1" Datatype="Real" />
+    <Member Name="Analog_output_2" Datatype="Real" />
+    <Member Name="Analog_input_1" Datatype="Real">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Potenciómetro ventana 1</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Analog_input_2" Datatype="Real">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Potenciómetro ventana 2</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Analog_input_3" Datatype="Real">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Potenciómetro puerta 1</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Analog_input_4" Datatype="Real">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Potenciómetro puerta 2</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Analog_input_5" Datatype="Real" />
+    <Member Name="Analog_input_6" Datatype="Real" />
+    <Member Name="Coil_1" Datatype="Bool">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Luz</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Coil_2" Datatype="Bool" />
+    <Member Name="Coil_3" Datatype="Bool" />
+    <Member Name="Coil_4" Datatype="Bool" />
+    <Member Name="Coil_5" Datatype="Bool" />
+    <Member Name="Coil_6" Datatype="Bool" />
+    <Member Name="Coil_7" Datatype="Bool" />
+    <Member Name="Coil_8" Datatype="Bool" />
+    <Member Name="Discrete_input_1" Datatype="Bool" />
+    <Member Name="Discrete_input_2" Datatype="Bool" />
+    <Member Name="Discrete_input_3" Datatype="Bool" />
+    <Member Name="Discrete_input_4" Datatype="Bool" />
+    <Member Name="Discrete_input_5" Datatype="Bool" />
+    <Member Name="Discrete_input_6" Datatype="Bool" />
+    <Member Name="Discrete_input_7" Datatype="Bool" />
+    <Member Name="Discrete_input_8" Datatype="Bool" />
+  </Section>
+</Sections></Interface>
+      <MemoryLayout>Optimized</MemoryLayout>
+      <MemoryReserve>100</MemoryReserve>
+      <Name>Data_Amatamotion</Name>
+      <Namespace />
+      <Number>16</Number>
+      <ProgrammingLanguage>DB</ProgrammingLanguage>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <MultilingualText ID="3" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="4" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.GlobalDB>
+</Document>

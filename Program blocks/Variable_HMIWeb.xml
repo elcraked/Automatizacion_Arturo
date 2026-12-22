@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V20" />
+  <SW.Blocks.GlobalDB ID="0">
+    <AttributeList>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
+  <Section Name="Static">
+    <Member Name="Web_Hora_Inicio_Tolva" Datatype="DTL" Version="1.0" />
+    <Member Name="Web_Hora_Abrir_Puertas" Datatype="DTL" Version="1.0" />
+    <Member Name="Web_Hora_Cerrar_Puertas" Datatype="DTL" Version="1.0" />
+    <Member Name="Web_Ventanas" Datatype="Bool" />
+    <Member Name="Web_Manual" Datatype="Bool" />
+    <Member Name="Web_Tolva" Datatype="Bool" />
+    <Member Name="Web_Puertas" Datatype="Bool" />
+    <Member Name="Web_Luz" Datatype="Bool" />
+    <Member Name="Web_Pot_vent_max" Datatype="Int" />
+    <Member Name="Web_Pot_vent_min" Datatype="Int" />
+    <Member Name="Web_Pot_pue_max" Datatype="Int" />
+    <Member Name="Web_Pot_pue_min" Datatype="Int" />
+    <Member Name="Web_Temperatura" Datatype="Real">
+      <StartValue>0.0</StartValue>
+    </Member>
+    <Member Name="Web_Consigna_Temperatura" Datatype="Real" />
+    <Member Name="Web_Estado_Tolva" Datatype="Bool" />
+    <Member Name="Web_Estado_Circuito_Alim" Datatype="Bool" />
+    <Member Name="Web_Estado_Ventanas" Datatype="Bool" />
+    <Member Name="Web_Estado_Puertas" Datatype="Bool" />
+    <Member Name="Web_Estado_Luz" Datatype="Bool" />
+    <Member Name="Web_Tiempo_Alimentacion" Datatype="Int" />
+  </Section>
+</Sections></Interface>
+      <MemoryLayout>Optimized</MemoryLayout>
+      <MemoryReserve>100</MemoryReserve>
+      <Name>Variable_HMIWeb</Name>
+      <Namespace />
+      <Number>8</Number>
+      <ProgrammingLanguage>DB</ProgrammingLanguage>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <MultilingualText ID="3" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="4" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.GlobalDB>
+</Document>

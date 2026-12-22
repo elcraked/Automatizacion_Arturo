@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V20" />
+  <SW.Blocks.InstanceDB ID="0">
+    <AttributeList>
+      <InstanceOfName>FB_Ventanas</InstanceOfName>
+      <InstanceOfType>FB</InstanceOfType>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
+  <Section Name="Input">
+    <Member Name="Abrir" Datatype="Bool" />
+    <Member Name="Potenciometro_ven_1" Datatype="Int" />
+    <Member Name="Potenciometro_ven_2" Datatype="Int" />
+    <Member Name="Cerrar" Datatype="Bool" />
+    <Member Name="Pot_max" Datatype="Int" />
+    <Member Name="Pot_menos" Datatype="Int" />
+  </Section>
+  <Section Name="Output">
+    <Member Name="Salida_todo_nada_abrir" Datatype="Bool" />
+    <Member Name="Salida_todo_nada_cerrar" Datatype="Bool" />
+    <Member Name="Salida_analog_abrir" Datatype="Word" />
+    <Member Name="Salida_analog_cerrar" Datatype="Word" />
+    <Member Name="Estado" Datatype="Bool" />
+  </Section>
+  <Section Name="InOut" />
+  <Section Name="Static">
+    <Member Name="Abrir_Aux" Datatype="Bool" />
+    <Member Name="Cerrar_Aux" Datatype="Bool" />
+    <Member Name="etapa" Datatype="UInt" />
+  </Section>
+</Sections></Interface>
+      <Name>FB_Ventanas_DB</Name>
+      <Namespace />
+      <Number>6</Number>
+      <ProgrammingLanguage>DB</ProgrammingLanguage>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <MultilingualText ID="3" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="4" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.InstanceDB>
+</Document>
